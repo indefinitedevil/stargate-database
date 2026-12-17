@@ -6,7 +6,6 @@
         <form method="POST" action="{{ route('characters.store-log') }}" id="add-log">
             <p class="text-xl">{{ empty($editLog) ? __('Add new log') : __('Edit log') }}</p>
             @csrf
-            @include('partials.errors')
             @if (!empty($editLog))
                 <input type="hidden" name="log_id" value="{{ $editLog->id }}">
                 <input type="hidden" name="character_skill_id" value="{{ $editLog->character_skill_id }}">

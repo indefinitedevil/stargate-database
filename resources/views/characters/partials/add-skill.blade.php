@@ -5,7 +5,6 @@
     <form method="POST" action="{{ route('characters.store-skill') }}" id="add-skill">
         <p class="text-xl">{{ empty($editSkill) ? __('Add new skill') : __('Edit skill: :skill', ['skill' => $editSkill->name]) }}</p>
         @csrf
-        @include('partials.errors')
         @if (!empty($editSkill))
             <input type="hidden" name="id" value="{{ $editSkill->id }}">
         @endif
